@@ -1,1 +1,1 @@
-졸꾸의 신 위키
+[[https://www.facebook.com/groups/jolggu|졸꾸의 신]]
