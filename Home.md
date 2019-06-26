@@ -1,1 +1,1 @@
-[[https://www.facebook.com/groups/jolggu|졸꾸의 신]]
+[[졸꾸의 신|https://www.facebook.com/groups/jolggu]]
