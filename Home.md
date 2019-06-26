@@ -1,1 +1,1 @@
-Welcome to the - wiki!
+졸꾸의 신 위키
